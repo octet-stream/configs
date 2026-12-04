@@ -1,20 +1,18 @@
-{ inputs, self, ... }:
+{ self, ... }:
 let
   hostname = "macbook-pro";
   username = "octetstream";
   userModuleKey = self.lib.mkUserModuleKey hostname username;
 in
 {
-  flake.modules.homeManager.${userModuleKey} = { pkgs, ... }: {
+  flake.modules.homeManager.${userModuleKey} = { ... }: {
     imports = [ self.modules.homeManager.catppuccin ];
 
-    catppuccin.sources.vscode =
-      inputs.catppuccin.packages.${pkgs.stdenv.hostPlatform.system}.vscode.override
-        {
-          pnpm_10 = pkgs.pnpm_10_latest;
-        };
-
     catppuccin = {
+      # Enable Catppuccin, but only for explicitly enabled integrations.
+      enable = true;
+      autoEnable = false;
+
       flavor = "mocha";
       accent = "blue";
     };

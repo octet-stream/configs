@@ -19,6 +19,7 @@ in
       self.modules.homeManager.${mkFirefoxModuleKey "pinned"}
       self.modules.homeManager.${mkFirefoxModuleKey "search-engines"}
       self.modules.homeManager.${mkFirefoxModuleKey "settings"}
+      self.modules.homeManager.${mkFirefoxModuleKey "theme"}
     ];
   };
 }
