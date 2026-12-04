@@ -15,7 +15,7 @@ in
           "extensions.autoDisableScopes" = 0;
         };
 
-        extensions.packages = with pkgs.nur.repos.rycee.firefox-addons; [
+        extensions.packages = with pkgs.firefox-addons; [
           ublock-origin
           wappalyzer
           onepassword-password-manager

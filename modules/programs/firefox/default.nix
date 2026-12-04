@@ -3,12 +3,12 @@
   flake.modules.darwin.firefox = {
     nixpkgs.overlays = [
       inputs.nixpkgs-firefox-darwin.overlay
-      inputs.nur.overlays.default
+      inputs.firefox-addons.overlays.default
     ];
   };
 
   flake.modules.nixos.firefox = {
-    nixpkgs.overlays = [ inputs.nur.overlays.default ];
+    nixpkgs.overlays = [ inputs.firefox-addons.overlays.default ];
   };
 
   flake.modules.homeManager.firefox =

@@ -21,7 +21,7 @@ in
       };
 
       programs.firefox.profiles.default.extensions.packages = [
-        pkgs.nur.repos.rycee.firefox-addons.firefox-color
+        pkgs.firefox-addons.firefox-color
       ];
     };
 }
