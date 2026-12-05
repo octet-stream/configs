@@ -38,13 +38,7 @@ or using `nh`
 nh darwin switch
 ```
 
-or via custom alias for previous command
-
-```sh
-mac-rebuild
-```
-
-Both `nh` and `mac-rebuild` can be executed outside of the configs root without explicit path to the flake,
+The `nh` command can be executed outside of the configs root without explicit path to the flake,
 because they will look at `$NH_FLAKE` environment variable to determine the path.
 This variable will be set on your first system rebuild.
 
@@ -53,7 +47,7 @@ This variable will be set on your first system rebuild.
 To update flake inputs use following command:
 
 ```sh
-mac-up
+nh darwin switch -u
 ```
 
 or (in configs root)
