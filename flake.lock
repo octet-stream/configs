@@ -181,11 +181,11 @@
     "infisical-cli": {
       "flake": false,
       "locked": {
-        "lastModified": 1797382054,
-        "narHash": "sha256-e9SV4ZCI8D88pD8C3NafuhxwzIxe3HPfsbfNKTMlwXA=",
+        "lastModified": 1797873178,
+        "narHash": "sha256-ktqW57UcCtQ5o0krytwvTxWBYNbBohu8/x1Bhk4IZwU=",
         "owner": "Infisical",
         "repo": "homebrew-get-cli",
-        "rev": "0a29c0ad03d5f03c68b55a019fd41e0e82c6f41f",
+        "rev": "2baaf119622c47c3c912e1b41961ec3cd083ddd6",
         "type": "github"
       },
       "original": {
